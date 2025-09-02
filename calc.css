@@ -1,0 +1,116 @@
+body{
+    background-color: lightgoldenrodyellow;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 300px;
+    justify-content: center;
+
+    background-color: rgb(221, 116, 133);
+    padding-top: 20px; 
+    padding-bottom: 20px;
+    padding-left: 62px;
+    padding-right: 80px;
+    max-width: 250px;
+
+
+    border-width: 2px;
+    border-style: solid;
+    border-color: hsla(0, 0%, 0%, 0.273);
+    border-radius: 5px;
+
+    box-shadow: 2px 2px 5px;
+}
+
+.display{
+    height: 60px;
+    width: 315px;
+    font-size: 50px;
+    text-align: center;
+    margin: 0;
+
+    box-shadow: inset 1px 1px 5px rgba(0, 0, 0, .3);
+}
+
+.bttn{
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+    margin: 0;
+
+    background-color: rgb(237, 213, 213);
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.27);
+
+    font-size: 50px;
+    font-weight: 450;
+    text-align: center;
+
+    cursor: pointer;
+}
+
+.bttn:hover{
+    background-color: hsla(0, 41%, 88%, 0.778);
+}
+
+.bttn:active{
+    background-color: hsla(0, 44%, 96%, 0.86);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 15px;
+}
+
+.fourth-column .bttn{
+    background-color: rgb(136, 183, 234);
+}
+
+.fourth-column .bttn:hover{
+    background-color: hsla(211, 70%, 73%, 0.778);
+}
+
+.fourth-column .bttn:active{
+    background-color: hsla(211, 81%, 84%, 0.889);
+}
+
+.first-column{
+    margin-right: 5px;
+}
+
+.second-column{
+    margin-right: 5px;
+}
+
+.third-column{
+    margin-right: 5px;
+}
+
+.r1-bttn{
+    margin-bottom: 5px;
+}
+
+.r2-bttn{
+    margin-bottom: 5px;
+}
+
+.r3-bttn{
+    margin-bottom: 5px;
+}
+
+.r4-bttn{
+    margin-bottom: 5px;
+}
+
+.r5-bttn{
+    margin-bottom: 5px;
+}

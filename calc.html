@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calc JS Practice</title>
+
+    <link href="calc.css" rel="stylesheet"/>
+</head>
+    <body>
+        <div class="container">
+            <input class="display" id="js-display" readonly>
+
+
+            <div class="buttons">
+                <div class="first-column">
+                    <button class="bttn r1-bttn" onclick="clearDisplay()">C</button>
+                    <button class="bttn r2-bttn" onclick="appendToDisplay('7')">7</button>
+                    <button class="bttn r3-bttn" onclick="appendToDisplay('4')">4</button>
+                    <button class="bttn r4-bttn" onclick="appendToDisplay('1')">1</button>
+                    <button class="bttn r5-bttn" onclick="appendToDisplay('00')">00</button>
+                    
+                </div>
+                
+                <div class="second-column">
+                    <button class="bttn r1-bttn" onclick="appendToDisplay('')">+/-</button>
+                    <button class="bttn r2-bttn" onclick="appendToDisplay('8')">8</button>
+                    <button class="bttn r3-bttn" onclick="appendToDisplay('5')">5</button>
+                    <button class="bttn r4-bttn" onclick="appendToDisplay('2')">2</button>
+                    <button class="bttn r5-bttn" onclick="appendToDisplay('0')">0</button>
+                    
+                </div>
+                
+                <div class="third-column">
+                    <button class="bttn r1-bttn" onclick="appendToDisplay('')">%</button>
+                    <button class="bttn r2-bttn" onclick="appendToDisplay('9')">9</button>
+                    <button class="bttn r3-bttn" onclick="appendToDisplay('6')">6</button>
+                    <button class="bttn r4-bttn" onclick="appendToDisplay('3')">3</button>
+                    <button class="bttn r5-bttn" onclick="appendToDisplay('.')">.</button>
+                    
+                </div>
+                
+                <div class="fourth-column">
+                    <button class="bttn r1-bttn" onclick="appendToDisplay('/')">/</button>
+                    <button class="bttn r2-bttn" onclick="appendToDisplay('*')">*</button>
+                    <button class="bttn r3-bttn" onclick="appendToDisplay('-')">-</button>
+                    <button class="bttn r4-bttn" onclick="appendToDisplay('+')">+</button>
+                    <button class="bttn r4-bttn" onclick="calculate()">=</button>
+                </div>
+            </div>
+        </div>
+        
+
+        <script src="calc.js"></script>
+    </body>
+</html>
